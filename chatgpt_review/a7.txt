@@ -1,0 +1,187 @@
+Q1. Decisions — A1 to A4
+
+KEEP all others not listed.
+
+REWORD
+
+A1.3: Every beat must have observable cause → effect. No character may know, say or react to information not yet received.
+
+A1.4: Dialogue must sound naturally spoken, respond logically, avoid repetition and preserve correct Tamil address forms. One comfort phrase at its strongest moment.
+
+A1.7: Replace percentages with coverage requirements; see Q4.
+
+A1.9: Approved owner wording is immutable. Suggestions require approval; removed content must be absent from scripts, prompts and images.
+
+A2.1: Add planned EDIT IN/OUT and usable action endpoint to §6 shot card.
+
+A2.3: Use §13 speech limits and model-specific duration rules. Remove universal formula; measure actual Tamil delivery before promising runtime.
+
+A3.2: Speaking faces must be visible and readable; framing must obey §9's approved two-shot/OTS coverage.
+
+A3.7: Require exact cast count, no unplanned entrances and only assigned dialogue.
+
+A3.8: Isolate the acting character only when necessary and §9 permits it.
+
+A4.3: Every prop must have an explicit owner, hand, movement, transfer and final location.
+
+MOVE
+
+A1.5 → §3 religious accuracy; vocabulary exceptions into religious terminology reference.
+
+A2.5 → SIT production/file-management SOP.
+
+A2.6 → SIT automation/tooling SOP; retain prompt-to-shot-card traceability in master.
+
+A2.7 → §12 keyframe QA; one image per distinct beat, not necessarily every shot.
+
+A3.9 → §11 keyframe editing method.
+
+A3.10 → SIT group-entry rules.
+
+A4.4 → SIT situation rules.
+
+A4.5 → §17 QA + SIT event rules.
+
+A4.6 → SIT situation rules.
+
+DROP
+
+A2.8's film ≤90 s: conflicts with approved longer films. Keep animatic and look/voice testing.
+
+A1.7's fixed coverage percentages: replace with editorial requirements, not quotas.
+
+Q2. Conflicts with master §§7–13
+
+Appendix
+
+	
+
+Master
+
+	
+
+Conflict
+
+
+
+
+A3.2
+
+	
+
+§9
+
+	
+
+Close-up opening vs two-shot/OTS coverage
+
+
+
+
+A3.8
+
+	
+
+§9
+
+	
+
+Isolated actor vs both-face dialogue coverage
+
+
+
+
+A3.10
+
+	
+
+§8
+
+	
+
+Avoid group entry vs permitted story-required entry
+
+
+
+
+A2.3
+
+	
+
+§13
+
+	
+
+Universal timing formula vs model-specific limits
+
+
+
+
+A2.8
+
+	
+
+§19
+
+	
+
+90-second ceiling vs approved longer films
+
+
+
+
+A4.5
+
+	
+
+§13
+
+	
+
+Animating events vs constructing them in editing
+
+Q3. Eight missing checks
+
+Story motivation: Every action has a visible trigger and consequence; audit beat by beat.
+
+Dramatic escalation: Stakes increase before the turning point; compare beat map.
+
+Geography: Draw room/character/door positions; verify every camera angle against the map.
+
+Screen direction: Check eyelines, entrances and exits across consecutive frames.
+
+Prop causality: Reconcile prop ledger against every START/END pair.
+
+Physical feasibility: Rehearse action duration against clip length and human movement speed.
+
+Editability: Verify every shot has a motivated cut-in, cut-out and usable transition.
+
+Model unpredictability: Review generated clips frame-by-frame against the action timeline; reject unexplained movement.
+
+Q4. A1.7 coverage percentages
+Revise
+
+For 45–65 seconds, fixed percentages are not reliable. Dialogue duration, reaction length and action complexity vary substantially.
+
+Better targets:
+
+Dialogue: approximately 25–40%.
+
+Reactions/actions: approximately 35–50%.
+
+Inserts/establishing details: approximately 15–25%.
+
+These are planning guides, not mandatory quotas. Every important dialogue exchange needs a visible listener reaction, either within the same shot or through an edit. Avoid forcing reaction shots after every line.
+
+Director's decision: Make story causality, emotional progression and editorial coverage mandatory; keep percentages advisory.
+
+Master reviewed: §§3–19 of the repository version dated 2026-12-10. 
+GitHub
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Think

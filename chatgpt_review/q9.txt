@@ -1,0 +1,15 @@
+Decisions on part 2: I accept your rewords and moves, your 8 checks and push-in max 1.08x (1.10x only after inspecting the exported file).
+Clarification C3 on A9.2: our "no music" means NO INSTRUMENTS. The owner-approved bed is a wordless VOICE-ONLY humming nasheed (files 499776/499783), sidechain ducked, only on emotional beats. So A9.2 is about that humming bed, not music. Keep it (reworded) or still drop? Give final wording.
+Clarification C4 on A8.4: 150 Hz was the owner's tested value for police/older men after two rejections. I will write: natural deep voice, about 150 Hz worked, never pitch-shifted. OK?
+Clarification C5 on A9.4: this is NOT foley. It is Flow's own clip generation failing when the Audio line is complex; we discard Flow audio anyway. Keep as SIT tool rule?
+
+Part 3: director tools. I researched free tools:
+[a] Google Research AI co-director / CANVAS / VQQA (paper only): persistent memory of characters, locations, object states; returning location = retrieve its anchor; after each generation a VLM answers targeted questions and the critique rewrites the PROMPT, not pixels; pick the best take by scoring all takes against the ORIGINAL prompt, not the last iteration; final judge on the assembled film.
+[b] ScreenWeaver clip planner (free, browser): identical continuity header in every clip prompt, ENTRY STATE and EXIT STATE per clip, last frame of clip N = first frame of N+1, clips 1-2 s under the model cap, cut on action, never split one dialogue line across clips, about 2.5 words/s dialogue + 20% handles.
+[c] TheRightGPT sequence builder (free): per shot purpose, framing, angle, move, lens, duration; CSV/JSON export.
+[d] Crevas script-to-shot-list (free), Storyboarder.ai (free plan, animatic), StudioBinder continuity log templates.
+Our pipeline: Claude writes shot cards + action timelines, Nano Banana keyframes from location masters, Veo/Omni clips with START/END frames, QA gate (WhisperX, SyncNet, ArcFace, Gemini judge).
+Q1. Which of these ideas should we ADOPT into the master as rules (give exact rule wording), and which tools are worth using vs. not (one line each, why)?
+Q2. Our Gemini judge: should it be VQQA style (targeted yes/no questions generated from the shot card) instead of a free review? Give 6 example targeted questions for a 2-person dialogue clip with a glass prop.
+Q3. Anything else a real director or script supervisor would add for AI films that we still miss? Max 5.
+Short, max 2500 characters, no angle brackets, use [square brackets].

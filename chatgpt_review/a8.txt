@@ -1,0 +1,227 @@
+Clarifications on Part 1
+
+C1 — Agree. A 90-second hard ceiling does not conflict with a 35–65-second target. A2.8 should be REWORD, not DROP:
+
+[ALL] Target runtime 35–65 seconds; absolute maximum 90 seconds. Confirm runtime using measured Tamil narration and final edit.
+
+C2 — Agree. Your clarification removes the A3.2 conflict, provided §9 does not prohibit this framing.
+
+Revised wording:
+
+[ALL] Speaker's START-frame face must be unobstructed, mouth closed and sufficiently close for readable lip-sync, while respecting §9's two-shot/OTS coverage.
+
+Part 2 — A5 to A11
+Q1. Decisions
+
+REWORD
+
+A5.1: No unmotivated door movement, unexpected doors or background shapes resembling exits.
+
+A5.2: Locations must visually communicate their real purpose; modern premium by default. One bed only applies to the specified hospital setup.
+
+A6.1: Camera framing must be unobstructed and intentional; locked-off is preferred when motion adds no story value.
+
+A6.2: Dialogue must use readable close coverage within §9; no distant walking dialogue.
+
+A6.4: Digital push-in only from chest-up or closer; never manufacture a close-up from a wide.
+
+A7.1: Remove unrelated gestures and morphs through prompt prevention and edit trimming; preserve story-critical movement.
+
+A7.3: Define only desired positive actions; do not introduce unwanted actions in prompts, even as negative instructions.
+
+A7.4: Dua posture and movement must follow the approved religious direction; no invented gestures.
+
+A7.6: Check story-critical actions frame-by-frame at 5 fps; trim or reject failures.
+
+A8.1: Allow 1-second action lead; inspect first syllable independently. Any clipped syllable means regeneration, not acceptance based on recogniser output.
+
+A8.4: Cast voices by character, emotional state and natural delivery; avoid universal fixed-frequency requirements.
+
+A9.1: Every visible action needs matching real foley; ambience must match location and duck under dialogue.
+
+A9.3: Event sounds retain natural event timing, regardless of picture speed.
+
+A10.2: Review complete film as a viewer; verify cause/effect and continuity against the shot cards.
+
+A10.3: Reviewers may flag or suggest wording changes, never silently alter approved dialogue.
+
+A11.2: Explicitly distinguish approval, rejection and unresolved items.
+
+A11.4: Consolidate questions, never reopen decided points without new evidence; report blockers immediately.
+
+MOVE
+
+A5.3 → §8 + SIT for weather-specific checks.
+
+A5.4 → SIT; general door rules already in §8.
+
+A6.3 → SIT.
+
+A7.5 → SIT.
+
+A8.2 → post-production workflow SOP.
+
+A8.3 → §17 speech QA; reconcile WhisperX timing and Gemini Tamil recognition.
+
+A8.5 → §17 sync QA.
+
+A9.4 → SIT/tool troubleshooting SOP.
+
+A10.1 → §15/17.
+
+A10.4 → §17.
+
+A11.1 → §5.
+
+A11.3 → owner-review/revision SOP.
+
+DROP
+
+- A9.2: Nasheed arc and reused nasheed-only file −12 dB. Conflicts with current no-music/wordless-humming rules.
+
+Q2. Conflicts with master §§8–18
+
+Appendix
+
+	
+
+Master
+
+	
+
+Conflict
+
+
+
+
+A6.1
+
+	
+
+§9
+
+	
+
+Locked camera vs cinematic tracking
+
+
+
+
+A7.3
+
+	
+
+§13
+
+	
+
+Negative instructions vs Avoid restrictions
+
+
+
+
+A8.1
+
+	
+
+§13, §17
+
+	
+
+Recognition acceptance vs actual syllable integrity
+
+
+
+
+A8.4
+
+	
+
+§15
+
+	
+
+Fixed 150 Hz vs natural voice casting
+
+
+
+
+A9.2
+
+	
+
+§§3, 15
+
+	
+
+Nasheed bed vs no music
+
+
+
+
+A9.4
+
+	
+
+§15
+
+	
+
+Generated audio retries vs real recorded foley
+
+
+
+
+A10.4
+
+	
+
+§17
+
+	
+
+4 fps check duplicated
+
+Q3. Eight missing checks
+
+Camera: verify lens, camera axis and shot size against location master before generation.
+
+Action: compare every second of generated movement against approved action timeline.
+
+Lip-sync: measure phoneme-level offset; inspect plosives and first/last syllables.
+
+Tamil voice: native Tamil listener checks pronunciation, stress, dialect and naturalness.
+
+Sound: compare every audible event against visible source and timestamp.
+
+Edit: check continuity across every cut, including direction, eyelines and prop positions.
+
+QA: automated black-frame, freeze, duplicate-frame and audio-clipping scan.
+
+Final delivery: inspect actual exported 1080x1920 file, not just preview or source clips.
+
+Q4. A6.4 — Digital push-in
+Recommended maximum: 1.08×
+
+1.05×: safest.
+
+1.08×: recommended working maximum.
+
+1.10×: conditional upper limit after inspection.
+
+1.15×: avoid as standard.
+
+720p-to-1080p already requires 1.5× vertical enlargement. Additional digital cropping magnifies softness, especially around eyes and lips. Test on actual exported footage before approving.
+
+Director's decision: Keep physical camera coverage in the keyframes; use digital zoom only for subtle editorial emphasis.
+
+Master reference: MASTER_CINEMATIC_DIRECTOR.md, version 1, 10 December 2026. 
+GitHub
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Think

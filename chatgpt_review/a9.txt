@@ -1,0 +1,97 @@
+Q1. Adopt into the master
+
+I recommend adopting the following as mandatory production rules, independent of which software is used.
+
+New rules — exact wording
+
+[DIRECTOR MEMORY] Maintain canonical character, location and prop-state references. Every returning location or character must use its approved reference, not a newly invented interpretation.
+
+[SHOT STATE] Every shot card must define ENTRY STATE and EXIT STATE: character positions, posture, eyelines, costume, prop ownership and environmental state.
+
+[CONTINUITY] The END state of shot N must match the START state of shot N+1 unless an explicit transition explains the change.
+
+[PROMPT CONTROL] Use the original approved shot card as the evaluation baseline. Criticism may revise the prompt, never silently change the intended action or story.
+
+[TAKE SELECTION] Score every generated take against the original shot requirements, not against the latest regenerated version. Select the best compliant take, not simply the newest.
+
+[SHOT DESIGN] Every shot must specify purpose, framing, angle, camera movement, lens/look, duration, action and edit points.
+
+[DIALOGUE CUTS] Never split one spoken sentence across clips. Keep dialogue within one clip wherever possible; otherwise cut at a natural sentence boundary.
+
+[HANDLES] Reserve sufficient pre-action and post-action handles for editing. Do not cut before the action or reaction becomes readable.
+
+[FINAL JUDGE] Evaluate the assembled film, not merely individual clips. Check story comprehension, continuity, emotional progression and technical defects.
+
+Tool decisions
+
+[a] Research AI co-director/VQQA: ADOPT the methodology; paper concepts are not production software.
+
+[b] ScreenWeaver: USE its continuity-header and entry/exit-state concepts; verify its actual export and integration before relying on it.
+
+[c] TheRightGPT: USE if CSV/JSON exports reduce shot-card preparation.
+
+[d] Crevas: OPTIONAL; use only if it produces editable, sufficiently detailed shot lists.
+
+Storyboarder.ai: USE for animatics if the free plan permits adequate exports.
+
+StudioBinder: USE its continuity-log template; avoid duplicate record-keeping.
+
+Claude + Nano Banana + Veo/Omni: KEEP as the production backbone.
+
+WhisperX, SyncNet, ArcFace: KEEP as specialist checks, not final authorities.
+
+Q2. Gemini judge — VQQA approach
+Strong recommendation
+
+Yes. Replace unrestricted reviewing as the primary QA method with shot-card-derived targeted questions. Retain free review as a secondary final-film audit.
+
+Google Research describes VQQA as dynamically generating visual questions from prompts and using VLM critiques to guide prompt refinement. 
+Google Research
+
+Example: two-person dialogue with one glass
+
+Are exactly two people visible throughout the clip?
+
+Does the assigned speaker deliver only the approved dialogue, with no extra speech?
+
+Is the speaker's face unobstructed and mouth movement synchronized with the Tamil audio?
+
+Does the glass remain in the specified person's hand throughout the shot?
+
+Does the glass remain in the specified position and never duplicate, disappear or transfer unexpectedly?
+
+Do both characters maintain their approved positions, eyelines and body posture throughout?
+
+Each answer: [PASS / FAIL / UNCERTAIN], with timestamp and evidence frame.
+
+Important: [UNCERTAIN is not PASS]. A failed question should generate a corrective prompt suggestion, not automatic acceptance of the regenerated take.
+
+Q3. Five additional director/script-supervisor checks
+
+[Performance continuity] Compare facial expression and emotional intensity at every cut; prevent unexplained emotional resets.
+
+[Lighting continuity] Compare keyframe exposure, shadow direction, colour temperature and background brightness across adjacent shots.
+
+[Spatial continuity] Maintain a scene-level floor plan with camera positions; check the 180-degree rule and crossing the axis.
+
+[Negative-space QA] Check unwanted reflections, shadows, background people, extra fingers, duplicated objects and text frame-by-frame.
+
+[Version provenance] Every approved clip must record its shot ID, prompt version, START/END image hashes, model, generation ID and selected-take reason.
+
+Final production recommendation: Build your own lightweight director-control system around Claude, structured shot cards, reference-image libraries and Gemini QA. Do not let another AI tool become the authority over the owner's approved story.
+
+One important distinction: Google's published research is a framework description, not evidence that its research system is available as a free production application. 
+Google Research
+ ScreenWeaver's browser-based continuity planner is a practical concept to test. 
+ScreenWeaver
+ Storyboarder.ai's free-plan limits and export restrictions should be checked before adopting it for commercial production. 
+app.storyboarder.ai
++1
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Think

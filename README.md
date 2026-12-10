@@ -23,3 +23,11 @@ The original rule files are in `source/` (the newest date wins where they differ
 | source/s16/ | Episode S16 layouts and latest script changes |
 
 Raw links for an AI reader: `https://raw.githubusercontent.com/ilmtech/ai-video-production-rules/main/RULES_AUDIT.md` (same pattern for every file).
+
+
+## Added 2026-12-10 (all films, not only S16)
+- `MASTER_APPENDIX_A_ALL_FILMS.md` — read right after the master: lessons of every film EP001–S16 + director-control rules (A13).
+- `ISSUE_INVENTORY.md` — 708 issues from every film.
+- `COVERAGE_MATRIX_2026-12-10.md` — each issue → where its rule lives now (MISSING: 0).
+- `research/DIRECTOR_TOOLS_2026-12-10.md` — free director/storyboard/continuity tools checked.
+- `chatgpt_review/q7–q9, a7–a9` — ChatGPT review rounds on the appendix.

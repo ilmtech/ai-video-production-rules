@@ -1,0 +1,56 @@
+Thanks. My decisions on part 1: I accept your rewords and moves, advisory coverage numbers 25-40 / 35-50 / 15-25, and your 8 missing checks (story motivation, escalation, geography, screen direction, prop causality, feasibility, editability, model unpredictability).
+Clarification C1: our format is 35-65 s; NO approved film is longer than 90 s. So the 90 s ceiling is a hard max, not a conflict. Agree or show me the conflict?
+Clarification C2: A3.2 means: the speaker's face in the START frame is unblocked, mouth closed and close enough to read lips, inside the two-shot/OTS coverage of master section 9. Does that remove the conflict?
+
+Part 2 (A5 to A11) below. Same questions:
+Q1 KEEP/REWORD/MOVE/DROP (list only non-KEEP, with the new wording).
+Q2 conflicts with master sections 8 to 18 (name the pair).
+Q3 missing checks for camera, action, speech/lip-sync, Tamil voice, sound, edit, QA in Veo/Flow/Omni films: max 8, one line each with the check method.
+Q4 A6.4: is an edit push-in (max 1.15x) on a chest-up shot acceptable for 720p source upscaled to 1080x1920, or is the softness visible? Which max zoom?
+Short, max 2500 characters, no angle brackets, use [square brackets].
+
+## A5. Doors and locations
+- A5.1 [ALL] No door opens by itself; no new door near the camera; background shapes must not read as extra doors/exits. (I396, I398, I132)
+- A5.2 [ALL] Places look like what they are; modern premium by default (not hotel, not old lodge); hospital "one bed only, no other bed in the room". (I035, I037, I631)
+- A5.3 [ALL] Indoor: "no rain indoors, ceiling dry". Outdoor keyframes: sky checked for streaks/beams. (I008, I036)
+- A5.4 [SIT double door] he pushes ONE leaf once and walks straight in. [SIT lift] sign on the doors, call panel separate; box seen slightly off-axis, plain back-wall panels; jolt = crack/shake/red light, no door opening behind. (I397, I505, I129, I127)
+
+## A6. Camera
+- A6.1 [ALL] Static locked-off framing with a clear view; no foreground objects or door frames crossing. (I598)
+- A6.2 [ALL] No distant talking-while-walking; dialogue gets close coverage. No blurred frames; faces too close → a proper two-shot. (I011, I409)
+- A6.3 [SIT stairs] low camera looking up; no facing-camera climbs. (I497)
+- A6.4 [ALL] Edit push-in (zoompan, prescale ×3, smoothstep) only on a shot already chest-up or closer, max 1.15×; never to fake a close-up from a wide (§9). (I500)
+
+## A7. Action and expression
+- A7.1 [ALL] Cut before any unrelated gesture (hand to face/beard), head shake or morph; cut morph frames in the edit. (I004, I586, I456, I457)
+- A7.2 [ALL] Eyes go to what the person reacts to. (I393)
+- A7.3 [ALL] Never write an unwanted action even as a limit ("one nod"). (I551)
+- A7.4 [ALL] Dua only seated, hands still; the person stays seated through it. (I014, I055)
+- A7.5 [SIT rushed arrival] "door swings open fast, one quick step in, chest heaving" (or running footsteps on sound only). [SIT waking up] "eyelids flutter, confused eyes, fast breath, hoarse cracking voice". (I563, I392, I593)
+- A7.6 [ALL] Story-critical action checked at 5 fps; trim before the key beat if it breaks. (I564)
+
+## A8. Speech, lip-sync and voice
+- A8.1 [ALL] Assume the first word can be lost: 1 s physical action lead; first syllable cut → regenerate; if Whisper/Gemini hears it, accept it. (I091, I092, I119)
+- A8.2 [ALL] After any edit re-derive all later boundaries from the edited file; atrim inside the filter; assert each line length; re-check every line file; check long takes segment by segment for repeats and missing words; a word said twice → start at the second. (I079, I082, I083, I085, I080)
+- A8.3 [ALL] Tamil: Gemini listens for words; Whisper only for timing; forced alignment against the script. (I094, I066)
+- A8.4 [ALL] Voice casting: adviser = mature, deep, slower; desperate parent = raw fear (cracking, short breath); police/older men ≈150 Hz natural deep voice; narrator auditioned on a long line. (I477–I480, I686)
+- A8.5 [ALL] Dub: sentence by sentence; picture and vocals cut with the same windows and speed; cross-correlation sync check. (I339, I340)
+
+## A9. Sound
+- A9.1 [ALL] Footsteps on every visible walk; natural environment sound; group murmur ducked. (I446, I444)
+- A9.2 [ALL] Nasheed arc follows the story (worry → hope → gratitude, rising at the end); a reused nasheed-only file −12 dB before ducking; two beds by the same artist read as one. (I445, I075, I077)
+- A9.3 [ALL] Device sounds (monitor beep, indicator tick) at real speed even when the picture is slowed. (I683, I675)
+- A9.4 [SIT Flow audio fails] one simple sound in the Audio line, retry once; then shorten, delete the failed tile, retry. (I168, I169)
+
+## A10. Edit and QA
+- A10.1 [ALL] Speech gaps measured from the audio (VAD); last shot breathes (fade + end card). (I043, I418)
+- A10.2 [ALL] Watch the whole film as a viewer + viewer-logic checklist on frames every 0.5 s (who does what, cause → effect). (I112, I556)
+- A10.3 [ALL] ChatGPT/Gemini review may replace words in approved text, never add content. (I167)
+- A10.4 [ALL] Veo burned text/subtitles: 4 fps check, crop or reject. (I435, I437)
+
+## A11. Owner communication
+- A11.1 [ALL] Ambiguous instruction → restate it in one line and ask before building; "ask before" = explain, ask, wait. (I215, I217, I518)
+- A11.2 [ALL] A vague positive is not approval; list what is still open. Say what was checked and what was not. (I227, I224)
+- A11.3 [ALL] Rejected build → ask what failed, then rebuild from the owner's story line by line. (I517, I519)
+- A11.4 [ALL] Ask all questions first, never re-ask a decided point; report a stall at once. (I222, I220)
+

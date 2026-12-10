@@ -4,6 +4,8 @@ Version 1, 2026-12-10. Built by Claude from RULES_AUDIT_2026-12-10.md and the so
 
 **Every model reads this file FIRST, before any script, keyframe, prompt, clip or edit.** The older files (ERROR_LOG, MISTAKES_LIBRARY, FLOW_SITUATION_RULES, KEYFRAME_GATE, FLOW_PROMPT_LIBRARY, FLOW_PROMPT_STANDARD, FLOW_VEO_PLAYBOOK, VEO_DIALOGUE_PLAYBOOK) remain as **evidence and detail**. Where they disagree with this file, this file wins (§2).
 
+**Companion (same authority): `MASTER_APPENDIX_A_ALL_FILMS.md`** — the lessons of ALL films EP001…S16 (708-issue inventory `ISSUE_INVENTORY.md`, coverage `COVERAGE_MATRIX_2026-12-10.md`) and the director-control rules A13 (entry/exit state, targeted QA, take selection, provenance). Read it right after this file.
+
 ---
 
 ## 1. Purpose and scope
@@ -50,6 +52,8 @@ Tamil (plus EN/HI dub) Islamic story films, 9:16, realistic animation: Google Fl
 SHOT ID / VERSION:
 EPISODE / SCENE / LOCATION (master file):
 STORY PURPOSE (why this shot exists):
+SHOT DESIGN: framing, angle, camera move, lens/look, duration (A13.3)
+EDIT IN/OUT: seconds planned for use + handles; usable action end point (A2.1)
 SCRIPT LINE / SPEAKER (or none):
 MODEL / CLIP LENGTH (Veo 4/6/8 s; Omni 3–10 s = line x 1.25 + 1 s):
 START STATE ID / START IMAGE:
@@ -68,7 +72,10 @@ FIXED THROUGHOUT (positive states):
 AVOID (allowed terms only, §13):
 END STATE: every person's position/pose/gaze/mouth; every prop's holder/hand/place; doors; camera
 NEXT SHOT: next START state ID; exact END frame reused; approved transition if any
+QA QUESTIONS: 5–8 yes/no checks for the targeted Gemini judge (A13.6)
+PROVENANCE (after pick): prompt version, START/END md5, model, account/project, take no., reason picked (A13.8)
 ```
+START STATE / END STATE above = the ENTRY / EXIT STATE of A13.2.
 
 ## 7. Character identity and continuity locks
 - Refs: owner face = his 2 photos first; other characters = their one approved ref; a person ref never brings its background (LOCK sentence: "the location is exactly the master plate; the other refs are only for face, body and clothes").
@@ -120,6 +127,7 @@ NEXT SHOT: next START state ID; exact END frame reused; approved transition if a
 7. Action result: END shows the planned result and nothing extra.
 8. Next START = the exact approved END of the previous continuous shot (print the END(n-1) | START(n) strip).
 Each pair's result (PASS/FAIL per check, with the strip image) is written to the episode gate file BEFORE the clip is generated; a FAIL or an empty row blocks generation. Checks are done on the images, never from memory.
+Also before generation: camera axis + shot size vs the location master (A6.5), lighting continuity vs adjacent shots (A10.5), feasibility of START→END in the clip length (A2.2).
 Plus KEYFRAME_GATE G1–G24 (text, watermark, extra people, scale, distance, sides strip).
 
 ## 13. Flow / Veo / Omni prompt construction
@@ -162,7 +170,7 @@ Before writing any prompt, find every situation of the shot in `FLOW_SITUATION_R
 Hadith checks of §3 recorded; zoom every frame for text, badge, bindi, extra people, modesty (neck/forearms), touch between characters, anatomical shapes, mirrored text.
 
 ## 17. Clip and film final QA (2026-12-10 ORDER — nothing is sent before it passes)
-Script diff + word gaps (WhisperX; Gemini listen for Tamil words), lip offset (SyncNet), face identity (ArcFace ≥ 0.6 vs owner photo; full-size frames during speech), freeze/black (ffmpeg), AI judge against the shot card's action timeline, 4 fps frame sheet by Claude (extra people, morphs, gestures, door states, props, sparkle corner), loudness per section, both streams start ≈ 0 and match length. Runs on the Hassan PC.
+Script diff + word gaps (WhisperX; Gemini listen for Tamil words), lip offset (SyncNet), face identity (ArcFace ≥ 0.6 vs owner photo; full-size frames during speech), freeze/black (ffmpeg), AI judge against the shot card's action timeline, 4 fps frame sheet by Claude (extra people, morphs, gestures, door states, props, sparkle corner), loudness per section, both streams start ≈ 0 and match length. Runs on the Hassan PC. Gemini judge in targeted-question mode (A13.6; UNCERTAIN is not PASS); takes scored against the ORIGINAL shot card, best compliant take wins (A13.5); final judge on the assembled exported film (A13.7, A10.2–A10.6).
 
 ## 18. Owner approval and delivery
 Reviews = artifact page (images + ok/change per item), Telegram note with the link; review clips one by one or by scene group; publication only of the complete approved film, after PREPOST_CHECKLIST. Questions = on-screen prompt + Telegram (with the image). Say SAMPLE vs FULL every time.
@@ -194,3 +202,11 @@ RULES_AUDIT_2026-12-10.md (full audit A–K), ERROR_LOG.md, MISTAKES_LIBRARY.md,
 | Date | Owner correction (short) | Section here | Files updated |
 |---|---|---|---|
 | 2026-12-10 | Master file created from RULES_AUDIT + ChatGPT review (rounds 1–6) | all | MASTER, banners on all source files, skill, CLAUDE.md |
+| 2026-12-10 | Heavy jobs (QA gate, ArcFace, SyncNet, Whisper, ffmpeg batches) on the Hassan PC by default | §17 | memory feedback_share_load_hassan, skill |
+| 2026-12-10 | Check EVERY image before the next; cross-check with master + LAYOUT + neighbouring shots (beside/opposite, depth, facing, doors, props) | §11, §12 | MISTAKES_LIBRARY, memory feedback_check_each_image, skill |
+| 2026-12-10 | Two people side by side on one sofa = front two-shot; never OTS (S16 R8a/R9 rejected) | §9 | MISTAKES_LIBRARY, skill |
+| 2026-12-10 | Gaze to the other person written as SCREEN-LEFT/RIGHT + "looks straight into X's eyes" (R8b looked away twice) | §9, §10 | GROUP2_SCRIPT_REV2 |
+| 2026-12-10 | No glass ever near Imran; all glasses at the table's left end on Vinod's side (S16 sofa scene) | §8 | GROUP2_SCRIPT_REV2, GROUP2_LAYOUT |
+| 2026-12-10 | S16 R13a: Karthik AND Vinod both watch Imran while he walks out | §4 | GROUP2_SCRIPT_REV2 |
+| 2026-12-10 | Questions = AskUserQuestion prompt + Telegram, with each image sent one by one to Telegram | §18 | memory feedback_questions_tamil_telegram, skill |
+| 2026-12-10 | Owner: master was checked only against S16 → all films covered: 708-issue inventory, Appendix A (ChatGPT rounds 7–9), director-tool research, Gemini judge targeted-question mode | §1, §6, §12, §17, Appendix A | MASTER_APPENDIX_A_ALL_FILMS.md, ISSUE_INVENTORY.md, COVERAGE_MATRIX_2026-12-10.md, research/DIRECTOR_TOOLS_2026-12-10.md, tools/qa/gemini_judge.py |
