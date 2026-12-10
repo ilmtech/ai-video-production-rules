@@ -1,0 +1,43 @@
+ChatGPT said:
+
+K2 – Revised rule: Keep tested, short Avoid terms for unwanted character micro-movements when they are paired with a positive lock: e.g. “He does not blink” + “Avoid: blinking, wide eyes”, or “his lips stay closed” + “Avoid: open mouth, parted lips, talking.” Do not put unwanted event/action phrases involving movable story objects or scene events in Avoid—especially “doors opening”; state the required object state positively instead, e.g. “the lift doors stay shut.” The distinction is character micro-movement suppression (tested) versus prop/event action wording that can trigger the event (B1 tested). 
+FLOW_SITUATION_RULES.md
+ 
+FLOW_SITUATION_RULES.md
+ 
+ERROR_LOG.md
+
+K4–K10
+
+4. K4 – Keep: “The speaker says in a [voice]: [Tamil line].” – Use quotation marks only if a controlled test proves better and the owner approves. – The colon format is the current tested prompt-library standard. 
+RULES_AUDIT.md
+
+5. K5 – Keep: “Cheeks dry, no tear drop.” – Wet, glistening lower eyelids only when explicitly required and approved; no running tears or cheek streaks. – The latest owner correction supersedes earlier tear experiments. 
+RULES_AUDIT.md
+
+6. K6 – Keep: “Build from the approved master + the owner’s photos; other singles of a person are edits of one base single.” – Within an approved continuous scene, the next START must still match the previous clip’s LAST frame; do not chain rejected or identity-drifting frames. – This separates creating approved base images from maintaining continuity between clips. 
+RULES_AUDIT.md
+ 
+ERROR_LOG.md
+
+7. K7 – Keep: “For S16 R13, no visible door shot; departure is sound only.” – Other approved arrival/entry shots may show the door opening and entry when that shot specifically requires it. – The latest S16 instruction is a shot-specific exception, not a universal ban on doors. 
+RULES_AUDIT.md
+
+8. K8 – Keep: “Cinematic moving camera, tracking, establishing shots, match cuts and sound bridges.” – Static or slow camera remains valid for individual action clips when it improves animation reliability; no orbit. – Film-level cinematic direction and clip-level animation simplicity serve different purposes. 
+RULES_AUDIT.md
+
+9. K9 – Keep: “R11: 1400 வருஷ பழைய ரூல்ஸை உன்னோடவே வச்சுக்க!” – Do not remove or rewrite “1400” without owner approval; if Flow mispronounces it, use an owner-approved recorded line or voice overlay. – The latest explicit owner approval wins; pronunciation remains unresolved. 
+RULES_AUDIT.md
+
+10. K10 – Keep: “Visible speaking faces required for character dialogue and lip-sync.” – Narration, silent reactions and flashbacks without spoken character dialogue do not require lip-sync. – This follows the latest requirement without forcing speaking faces into every shot. 
+RULES_AUDIT.md
+
+Master-rule hierarchy: newest explicit owner instruction → approved episode-specific instruction → tested studio rule → official vendor guidance → untested recommendation. An older rule must never silently override a newer approved rule.
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Think

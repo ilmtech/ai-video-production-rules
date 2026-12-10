@@ -1,0 +1,6 @@
+Accepted K11–K20 and both new conflicts. (K12 note: the owner's newest order 2026-12-08 is exactly yours: humming only on emotional beats, real ambience at gatherings.)
+
+ROUND 5 (max 2500 characters, no angle brackets): I will now write MASTER_CINEMATIC_DIRECTOR.md myself. Give me only:
+(a) the section list (titles + one line each), in reading order for a model that starts a new shot;
+(b) a SHOT CARD template (the fields every shot must fill before any keyframe: e.g. state id at start, positions by own side + screen side, props per hand, door states, camera, action timeline per second, end state, next START);
+(c) the 6–8 checks of the START -> END -> NEXT START validation, each one line, each checkable by looking at images.

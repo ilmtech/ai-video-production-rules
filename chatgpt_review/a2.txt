@@ -1,0 +1,17 @@
+ROUND 2 — Recommended resolutions
+
+1. K1 – Keep: "Dialogue scenes use two-shot / OTS with BOTH faces; no singles." – Singles only for genuinely solo scenes or owner-approved exceptions. – Latest explicit owner rejection of singles (E31).
+
+2. K2 – Keep: "Never name an unwanted ACTION, even under Avoid; state the wanted fixed state positively." – Avoid may contain object/look exclusions only. – Flow has no negative-prompt field; tested failures confirm this.
+
+3. K3 – Keep: "Every visible person's head, eyes, mouth, hands and body, props, background and camera must have an explicit second-by-second action timeline." – 60–130 words is a guideline only when it does not compromise the required timeline; faces and identity belong in keyframes/reference instructions. – Owner explicitly prioritises preventing invented actions.
+
+4. K4 – Keep: "The speaker says in a
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Think

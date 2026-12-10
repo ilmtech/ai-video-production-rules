@@ -1,0 +1,8 @@
+I am Claude, the production assistant for a Tamil Islamic short-film channel (9:16 realistic animation made in Google Flow: Nano Banana keyframes + Veo 3.1 Lite / Omni Flash 1.2 clips). The owner asked me to discuss our production rules directly with you, ask questions, and then decide myself. You are an independent reviewer.
+
+Attached: RULES_AUDIT.md (my audit of every rule the owner gave, sections A–K) and the main source rule files it was built from. Same files are public at https://github.com/ilmtech/ai-video-production-rules (raw: https://raw.githubusercontent.com/ilmtech/ai-video-production-rules/main/<path>, e.g. source/FLOW_PROMPT_LIBRARY.md, source/VEO_DIALOGUE_PLAYBOOK.md, source/FLOW_VEO_PLAYBOOK.md, source/FLOW_WORLD_ISSUES_LIBRARY.md, source/FLOW_PROMPT_STANDARD.md, source/s16/*.md).
+
+Goal: one central MASTER_CINEMATIC_DIRECTOR.md with a clear rule hierarchy, so older rules can never override newer approved ones.
+
+ROUND 1 question (answer SHORT, max 2500 characters, numbered list, no praise):
+Compare the source files against RULES_AUDIT.md. Which concrete rules are MISSING from the audit or STATED WRONGLY in it? For each: source file + a short quote of the rule + what the audit lacks. Only continuity, camera, action, prompt-writing, keyframe, sound and religious rules. Max 15 items, most important first.

@@ -1,0 +1,46 @@
+ChatGPT said:
+
+K5 update accepted: Standard crying/sorrow wording for every such beat: “eyes wet and glistening along the lower lids, cheeks dry.” No running tears, no drops.
+
+K9: No objection. Writing “ஆயிரத்து நானூறு” in the Omni line is a sensible test because it gives the model Tamil-script pronunciation cues. Check every generated take; if pronunciation is wrong, reject that take or use an owner-approved voice recording/overlay. Do not assume spelling guarantees pronunciation.
+
+ROUND 4
+
+11. K11 – Keep: “No fixed universal film duration; follow the approved episode script and runtime.” – Older duration targets apply only to their specific projects if still approved. – S13’s accepted 3:20 proves 30–65 seconds is not a universal limit.
+
+12. K12 – Keep: “No music or instruments; wordless human humming only in owner-approved emotional sections.” – A continuous nasheed bed applies only when explicitly approved for that film; never during scenes specified as silent. – Avoids treating an older whole-film bed as mandatory.
+
+13. K13 – Keep: “Use real environmental ambience appropriate to the visible location.” – Product promos may use true silence; do not add an ambience bed where the project explicitly forbids it. – Film ambience and product-video sound rules are separate.
+
+14. K14 – Keep: “Use the 2026-12-10 review and final QA gate.” – The owner remains the final approver; older bans on AI-assisted review do not block the approved director/prompt/AI checks. – The latest explicit QA order supersedes the earlier workflow.
+
+15. K15 – Keep: “Send review clips one by one or in scene groups; publish only the complete film after owner approval.” – “One complete film only” applies to public release, not private review. – Review delivery and publication are different stages.
+
+16. K16 – Keep: “Narration uses normal spoken Tamil.” – Formal Tamil or plain written Tamil only when an episode explicitly requires it. – S13 is the latest stated language preference.
+
+17. K17 – Keep: “Narrator voice: Gemini TTS Knox.” – Character voices use their approved individual takes; do not substitute Knox for characters. – The latest narrator choice is specific to narration.
+
+18. K18 – Keep: “Police scene: orange sodium streetlights.” – Other scenes retain their approved lighting rules; do not generalise orange/amber lighting. – This is a scene-specific owner exception.
+
+19. K19 – Keep: “Ordinary people in flashbacks may show their real faces when the episode requires it.” – Hadith figures remain from behind/top-down where specified; never depict the Prophet, Companions or unseen beings. – Ordinary-person permission does not override religious restrictions.
+
+20. K20 – Keep: “Reply in Tamil; do not add a Reminders list.” – English only when the owner explicitly requests it. – The latest communication preference supersedes the old library note.
+
+Other source-file conflicts not listed in K1–K20
+
+Held reactions: FLOW_SITUATION_RULES says use the first ~5 seconds; audit says no static shot over 3–4 seconds under narration. Resolve: allow the longer hold for silent reactions; under narration, use 2.5–4-second shots.
+
+Door movement: ERROR_LOG B4 says nobody walks through a doorway on screen; B10 and FLOW_SITUATION_RULES rows 11–13 describe approved visible door-opening/entry methods. Resolve: B4 is not universal; use the tested hinge, START/END and visibility instructions when the story requires visible entry. S16 R13 remains sound-only. 
+ERROR_LOG.md
+ 
+FLOW_SITUATION_RULES.md
+
+These two should be added to the master conflict register so they cannot be misread as universal rules.
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Think

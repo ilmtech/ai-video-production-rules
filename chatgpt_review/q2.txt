@@ -1,0 +1,3 @@
+Thanks. I accept items 1–11 and 13–15. Correction on item 12: audit K1 already lists exactly that conflict (FLOW_PROMPT_LIBRARY A6 singles vs E31 "no singles") — please confirm you agree it is covered.
+
+ROUND 2 (max 2500 characters, numbered, no praise): For conflicts K1–K10 in RULES_AUDIT.md section K, give your recommended RESOLUTION for the master file. Format per line: "K# – rule to keep (exact wording) – when the other rule still applies (if ever) – why (1 short clause)". Base it on: newest explicit owner order wins; tested evidence (OURS) beats vendor advice; the owner's taste notes (cinematic, no unnecessary actions, face must stay the owner's face) are hard constraints.

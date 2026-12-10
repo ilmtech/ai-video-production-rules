@@ -1,0 +1,119 @@
+ChatGPT said:
+(a) MASTER_CINEMATIC_DIRECTOR.md — section order
+
+Purpose and Scope — Defines the master rules for all cinematic films; product promos remain separate.
+
+Rule Authority and Conflict Hierarchy — Newest owner order → episode-specific approval → tested studio rule → vendor guidance → untested advice.
+
+Non-Negotiable Owner and Religious Constraints — Owner's face identity, Islamic restrictions, modesty, no unnecessary actions, no music/instruments.
+
+Project and Episode Overrides — Approved script, production bible, episode-specific exceptions and superseded rules.
+
+Shot Planning Workflow — Script OK → shot list → location/character masters → 0-credit animatic OK → keyframes → test clip → batch.
+
+Shot Card: Mandatory Pre-Keyframe Specification — Complete the card before generating any keyframe.
+
+Character Identity and Continuity Locks — Face references, clothes, body scale, own-side and screen-side positions.
+
+Location, Layout, Props and Door States — Master plate, geography, object ownership, hand positions and door states.
+
+Camera and Composition Rules — Shot size, axis, 180° rule, movement, framing and safe zones.
+
+Action Timeline and Motion Locks — Every visible element accounted for second by second; every action has a story reason.
+
+Keyframe Creation and Editing Rules — START/END creation, approved masters, reference order and reject guard.
+
+START → END → NEXT START Continuity Gate — Image-based checks before a clip is generated.
+
+Flow / Veo / Omni Prompt Construction — Speech, voice, action, fixed states, Avoid rules and model-specific syntax.
+
+Situation-Specific Tested Fixes — Link to FLOW_SITUATION_RULES; use the relevant tested fix, not generic guesses.
+
+Sound, Voice, Lighting and Pace — Humming only on emotional beats; real location ambience; approved voice and lighting.
+
+Religious and Visual QA — Hadith verification, forbidden depictions, text restrictions and human religious review.
+
+Clip and Film Final QA — Script match, speech gaps, lip-sync, identity, freeze/black frames and unnecessary motion.
+
+Owner Approval and Delivery — Review clips privately; publish only after complete-film approval.
+
+Error Prevention and Rule Updates — Check every reused clip after a rule change; log corrections in all source files.
+
+Appendices and Source Register — Templates, exact source filenames, dates, tested status and unresolved questions.
+
+(b) SHOT CARD — mandatory template
+Plain text
+SHOT ID / VERSION:
+EPISODE / SCENE / LOCATION:
+STORY PURPOSE:
+SCRIPT LINE / SPEAKER:
+MODEL / CLIP DURATION:
+
+START STATE ID:
+START IMAGE:
+END STATE ID:
+END IMAGE:
+
+CHARACTERS:
+- Name / visual identity:
+- Own-side + screen-side:
+- Exact position, posture, facing direction:
+- Face / eyes / mouth / head state:
+- Hands and arms:
+- Props held in EACH hand:
+
+LOCATION / GEOGRAPHY:
+- Master plate:
+- Doors: owner, screen side, hinge, open/closed state:
+- Furniture / objects and exact positions:
+- Background people / objects:
+
+CAMERA:
+- Shot size, height, angle, lens feel:
+- Camera position / axis / movement:
+- 180-degree side:
+- Composition / visible faces:
+
+ACTION TIMELINE:
+0–1s:
+1–2s:
+2–3s:
+[continue to clip end; include every visible person,
+hand, prop, background element and camera]
+
+FIXED THROUGHOUT:
+AVOID:
+END STATE:
+- Every person's final position, pose, gaze and mouth:
+- Every prop's final holder, hand and position:
+- Door / background / camera final state:
+
+NEXT SHOT:
+- Next START state ID:
+- Exact previous END frame to reuse:
+- Any approved intentional transition:
+(c) START → END → NEXT START validation
+
+Identity: Same face, hair, clothing and footwear in START, END and NEXT START.
+
+Position: Every character's own-side and screen-side position matches the planned movement.
+
+Pose: Body posture, head direction, gaze and mouth state progress plausibly.
+
+Hands and props: Each hand holds the correct object; no duplicate, vanished or transferred prop.
+
+Doors and geography: Door hinge, open/closed state, walls, furniture and camera axis remain consistent.
+
+Camera: Shot size, angle, screen direction and 180-degree side match the approved shot plan.
+
+Action result: END visibly shows the specified action's result; no unexplained extra movement or state change.
+
+Next START: NEXT START is the exact approved END frame of the previous continuous shot, with no reset or continuity jump.
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Think

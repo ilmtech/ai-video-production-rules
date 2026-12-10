@@ -1,0 +1,39 @@
+1. MISTAKES_LIBRARY.md §0b — “each shot's START frame = the EXACT END frame of the shot before it.” Audit D1 mentions this, but does not clearly preserve the stricter requirement that each END is an edit of its START, using one continuous edit chain. It also introduces a conflicting master-based workflow in K6 without defining exactly when a fresh base is permitted.
+
+2. KEYFRAME_GATE.md G9 — “No 'clean cut' loophole; only a new LOCATION may start fresh.” Audit D1 captures the rule, but does not explicitly prohibit treating a camera-angle change or a scene cut as permission to reset continuity.
+
+3. FLOW_PROMPT_LIBRARY.md P4 — “Voices (@Voice: Name) work only in Ingredients mode.” Missing from F. Important because character chips and voice references are not interchangeable.
+
+4. FLOW_PROMPT_LIBRARY.md P5 — “Your text prompt should complement, not contradict, your visual inputs.” Missing as an explicit conflict-prevention rule. The audit describes keyframe content but does not establish this prompt/reference consistency requirement.
+
+5. FLOW_PROMPT_LIBRARY.md E4 — “Timestamped beats [00:00-00:02] … are official for Veo 3.1.” Missing from F. Its limitation must also be retained: one-shot beat timing remains untested.
+
+6. FLOW_PROMPT_LIBRARY.md P8 — “It adds its own cuts unless told 'One continuous shot, no jump cuts'.” Audit mentions the instruction but omits the specific Omni failure mechanism and why it is mandatory.
+
+7. FLOW_PROMPT_LIBRARY.md P1–P3 — Veo Lite supports 4/6/8-second clips; Omni supports different durations and inputs. Missing from F. These are production constraints affecting prompt design and clip splitting.
+
+8. FLOW_SITUATION_RULES.md rows 37–41 — “Use only the first ~5 s of a held reaction”; “END = the same keyframe cropped 1.3x on the face.” Audit E/F mentions the first five seconds and close-ups, but omits the specific tested close-up END-frame method and its mouth/jaw lock.
+
+9. FLOW_SITUATION_RULES.md row 42 — “Write the camera side, the bike direction, WHO is on which side.” Audit D/E does not preserve this concrete two-person-on-a-bike framing rule, including large enough faces for lip-sync.
+
+10. FLOW_SITUATION_RULES.md row 47 — “One front master + one reverse master per seat.” Audit C describes two bright reverse-angle masters generally, but misses the specific multi-seat/single-shot master requirement and the risk of independently regenerated room layouts.
+
+11. FLOW_PROMPT_LIBRARY.md E1 vs Audit E/F — “Image-to-video: motion only. The frames carry faces, clothes, room and light. 60–130 words.” Audit K3 identifies the conflict with the second-by-second timeline but does not establish a hierarchy or resolution. This needs an explicit rule for what belongs in the prompt versus the keyframes.
+
+12. ERROR_LOG.md E31 / FLOW_PROMPT_LIBRARY.md A6 — “Dialogue scenes = two-shot / OTS with BOTH people in frame (no singles).” This conflicts with A6's preference for singles/OTS to reduce wrong-speaker risk. Audit K1 identifies a related conflict but does not explicitly identify these opposing dialogue-coverage instructions.
+
+13. MISTAKES_LIBRARY.md §3 — “Quran card = Jan Trust exact text, with an NFC-normalised match.” Audit H mentions Quran text accuracy but omits the required source and machine-verifiable NFC comparison.
+
+14. MISTAKES_LIBRARY.md §3 — “check the Arabic of all parallel narrations.” Audit H says visual details must match narrations, but omits checking parallel Arabic narrations and recording verification in RESEARCH_SHEET.md and the spec's verified field.
+
+15. ERROR_LOG.md B / MISTAKES_LIBRARY.md §2 — “Keep each Veo line under 5 s of speech.” Audit F covers Omni timing and speech continuity but misses this separate dialogue-duration limit.
+
+Important: Items 11–12 need decisions in the master document, not simply copying both conflicting instructions.
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Think
