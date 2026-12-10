@@ -1,0 +1,13 @@
+ChatGPT said:
+
+1. Shot card ownership: If the model fills the card from an incomplete brief, it may invent details; fix: the director/model drafts it, but the owner approves every field before keyframe generation.
+
+2. Superseded-file ambiguity: Old rules may still look authoritative; fix: add a prominent SUPERSEDED banner, date, replacement filename and a link to the current master in every retired file.
+
+3. Correction propagation: A new owner correction may update only one document; fix: maintain one dated correction log and update the master, relevant situation rule, error log and prompt lint together; record completion.
+
+4. Unresolved exceptions: A model may apply an episode-specific rule universally; fix: every exception must name its episode, scene and shot scope, expiry/status, and the general rule it overrides.
+
+5. Validation without enforcement: A checklist may be completed from memory or skipped under time pressure; fix: require image-by-image START/END/NEXT START comparison, owner approval and a recorded PASS before generating each clip; FAIL blocks generation.
+
+[Claude decision: 2–5 adopted in the master (§2, §12, §21, banners). 1 changed: Claude fills the card only from the approved script/LAYOUT/REV notes, unknown fields = "ASK" to the owner; the owner sees the cards with the keyframes on the review page (full per-field approval would slow every film).]

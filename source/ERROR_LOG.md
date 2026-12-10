@@ -57,7 +57,7 @@ The detailed history is in MISTAKES_LIBRARY.md. This file is the short, binding 
 | # | Error | Cause | RULE |
 |---|---|---|---|
 | D1 | A running chain broke with a syntax error | edited a bash script while it ran | Copy the runner (run_x_W.sh) and run the copy; never edit a running file |
-| D2 | Killed my own shell (again 12-07 21:55: the bracket pattern still matched a LATER line of the same command that started the runner again) | `pkill -f "name"` matched the command that contained the name | `pgrep -f "run_video7_[W]\.sh"` (bracket trick), kill by PID; NEVER kill and restart the same runner in one command: kill in one call, start in the next |
+| D2 | Killed my own shell (again 12-10 with `for p in $(pgrep -f "...")` — the pattern matched my own command; again 12-07 21:55: the bracket pattern still matched a LATER line of the same command that started the runner again) | `pkill -f "name"` matched the command that contained the name | `pgrep -f "run_video7_[W]\.sh"` (bracket trick), kill by PID; NEVER kill and restart the same runner in one command: kill in one call, start in the next |
 
 ## E. Working with the owner
 | # | Error | RULE |
